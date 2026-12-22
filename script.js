@@ -54,3 +54,76 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
   }, { threshold: .12 });
   revealTargets.forEach((element) => observer.observe(element));
 }
+
+const domainTerms = [
+  { pattern: "NX Open", target: "glossary-nx-open-ufunc" },
+  { pattern: "UFUNC", target: "glossary-nx-open-ufunc" },
+  { pattern: "GD&T", target: "glossary-alm-gdt" },
+  { pattern: "MBD", target: "glossary-mbd-pmi" },
+  { pattern: "PMI", target: "glossary-mbd-pmi" },
+  { pattern: "ECTR", target: "glossary-ectr" },
+  { pattern: "ECN", target: "glossary-ecn-ecr" },
+  { pattern: "ECR", target: "glossary-ecn-ecr" },
+  { pattern: "PDP", target: "glossary-pdp-npd" },
+  { pattern: "NPD", target: "glossary-pdp-npd" },
+  { pattern: "PLM", target: "glossary-plm-pdm" },
+  { pattern: "PDM", target: "glossary-plm-pdm" },
+  { pattern: "ERP", target: "glossary-erp-sap" },
+  { pattern: "SAP", target: "glossary-erp-sap" },
+  { pattern: "PTS", target: "glossary-pts-poc-ga" },
+  { pattern: "POC", target: "glossary-pts-poc-ga" },
+  { pattern: "T4S", target: "glossary-t4s" },
+  { pattern: "ALM", target: "glossary-alm-gdt" },
+  { pattern: "CRM", target: "glossary-crm" },
+  { pattern: "BOM", target: "glossary-bom" },
+  { pattern: "KBE", target: "glossary-kbe" },
+  { pattern: "CAD", target: "glossary-cad-cam" },
+  { pattern: "CAM", target: "glossary-cad-cam" }
+];
+
+function linkDomainTerms(root) {
+  const skipSelector = "a, script, style, nav, .glossary";
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+    acceptNode(node) {
+      if (!node.parentElement || node.parentElement.closest(skipSelector)) return NodeFilter.FILTER_REJECT;
+      return node.textContent.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+    }
+  });
+
+  const textNodes = [];
+  while (walker.nextNode()) textNodes.push(walker.currentNode);
+
+  textNodes.forEach((textNode) => {
+    const text = textNode.textData;
+    const alternatives = domainTerms
+      .map(({ pattern }) => pattern.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
+      .sort((a, b) => b.length - a.length)
+      .join("|");
+    const termLookup = new Map(domainTerms.map((term) => [term.pattern.toLowerCase(), term]));
+    const re = new RegExp(`(^|[^A-Za-z0-9])(${alternatives})(?=[^A-Za-z0-9]|$)`, "gi");
+    const matches = [...text.matchAll(re)];
+    if (!matches.length) return;
+
+    const fragment = document.createDocumentFragment();
+    let cursor = 0;
+    matches.forEach((match) => {
+      const termText = match[2];
+      const termStart = match.index + match[1].length;
+      const termEnd = termStart + termText.length;
+      if (termStart < cursor) return;
+      if (termStart > cursor) fragment.append(document.createTextNode(text.slice(cursor, termStart)));
+      const term = termLookup.get(termText.toLowerCase());
+      if (!term) return;
+      const link = document.createElement("a");
+      link.className = "domain-link";
+      link.href = `#${term.target}`;
+      link.textContent = termText;
+      fragment.append(link);
+      cursor = termEnd;
+    });
+    if (cursor < text.length) fragment.append(document.createTextNode(text.slice(cursor)));
+    textNode.replaceWith(fragment);
+  });
+}
+
+linkDomainTerms(document.querySelector("main"));

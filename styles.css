@@ -233,6 +233,9 @@ h2 em { font-family: Georgia, serif; font-weight: 400; color: var(--orange); }
 .glossary-grid dl div { display: grid; grid-template-columns: 120px 1fr; gap: 20px; border-bottom: 1px solid var(--line); padding: 18px 0; }
 .glossary-grid dt { font: 700 12px Calibri, Arial, sans-serif; }
 .glossary-grid dd { margin: 0; color: #555956; line-height: 1.55; }
+.glossary-grid dt a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.domain-link { color: inherit; text-decoration: underline; text-decoration-style: dotted; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.domain-link:hover { color: var(--orange); }
 
 .contact { background: var(--orange); color: var(--ink); padding-bottom: 90px; }
 .contact h2 em { color: var(--ink); }

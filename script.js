@@ -30,7 +30,7 @@ function applyTheme(theme) {
   if (themeColor) themeColor.content = theme === "dark" ? "#000000" : "#ffffff";
 }
 
-applyTheme(savedTheme === "dark" || savedTheme === "light" ? savedTheme : (systemTheme.matches ? "dark" : "light"));
+applyTheme(savedTheme === "dark" || savedTheme === "light" ? savedTheme : "dark");
 
 themeSwitch?.addEventListener("change", () => {
   const theme = themeSwitch.checked ? "dark" : "light";

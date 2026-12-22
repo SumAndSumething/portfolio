@@ -120,6 +120,7 @@ a { color: inherit; text-decoration: none; }
 .text-link { font: 700 12px "Space Mono", monospace; text-transform: uppercase; border-bottom: 1px solid var(--hero-text); padding: 8px 0; }
 .hero-visual { height: 590px; color: #84949c; position: relative; }
 .hero-visual svg { width: 150%; height: 100%; transform: translate(-8%, 2%); }
+.information-cycle-image { width: 100%; height: 100%; object-fit: contain; filter: saturate(1.08) contrast(1.04); }
 .cycle-visual { width: 100%; height: 100%; overflow: visible; }
 .cycle-rings circle { stroke: currentColor; stroke-width: 1.5; opacity: .18; stroke-dasharray: 5 12; transform-origin: 310px 310px; }
 .ring-outer { animation: cycle-spin 24s linear infinite; }

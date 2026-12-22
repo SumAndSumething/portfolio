@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" role="img" aria-labelledby="title desc">
+  <title id="title">Information Cycle</title>
+  <desc id="desc">A circular knowledge workflow showing Consolidate, Collaborate and Protect around Knowledge.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" x2="1"><stop offset="0" stop-color="#49d7ff"/><stop offset="1" stop-color="#1558ff"/></linearGradient>
+    <linearGradient id="green" x1="0" x2="1"><stop offset="0" stop-color="#78ffbf"/><stop offset="1" stop-color="#43c400"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="760" height="620" rx="28" fill="#050505"/>
+  <text x="380" y="58" fill="#c45cff" font-family="Calibri,Arial,sans-serif" font-size="38" font-weight="700" text-anchor="middle">Information Cycle</text>
+  <g font-family="Calibri,Arial,sans-serif" font-weight="700" text-anchor="middle">
+    <text x="220" y="132" fill="#fff" font-size="27">Consolidate</text>
+    <text x="540" y="132" fill="#fff" font-size="27">Collaborate</text>
+  </g>
+  <g fill="#fff" font-family="Calibri,Arial,sans-serif" font-weight="700" text-anchor="middle">
+    <text x="380" y="292" font-size="54">Knowledge</text>
+  </g>
+  <g fill="none" filter="url(#glow)">
+    <path d="M330 166 C400 106 510 112 570 166" stroke="url(#green)" stroke-width="28" stroke-linecap="round"/>
+    <path d="M570 166l-2-48m2 48-46 10" stroke="#78ff00" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M590 330 C590 470 495 540 400 548" stroke="url(#blue)" stroke-width="28" stroke-linecap="round"/>
+    <path d="M400 548l44-18m-44 18 24-39" stroke="#1d58ff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M330 548 C205 540 118 458 118 330" stroke="url(#green)" stroke-width="28" stroke-linecap="round"/>
+    <path d="M118 330l-30 38m30-38 34 35" stroke="#24ca78" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="Calibri,Arial,sans-serif" font-weight="700" text-anchor="middle">
+    <text x="380" y="578" fill="#fff" font-size="27">Protect</text>
+  </g>
+  <g fill="#050505" stroke="#fff" stroke-opacity=".18">
+    <circle cx="380" cy="245" r="132" fill="#050505"/>
+  </g>
+</svg>

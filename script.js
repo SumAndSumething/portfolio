@@ -14,16 +14,16 @@ primaryNav?.querySelectorAll("a").forEach((link) => {
   });
 });
 
-document.querySelectorAll('a[href^="#glossary-"]').forEach((link) => {
-  link.addEventListener("click", (event) => {
-    const target = document.querySelector(link.getAttribute("href"));
-    if (!target) return;
-    event.preventDefault();
-    const headerOffset = document.querySelector(".site-header")?.offsetHeight || 70;
-    const top = target.getBoundingClientRect().top + window.scrollY - headerOffset - 18;
-    window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
-    history.replaceState(null, "", link.getAttribute("href"));
-  });
+document.addEventListener("click", (event) => {
+  const link = event.target.closest('a[href^="#glossary-"]');
+  if (!link) return;
+  const target = document.querySelector(link.getAttribute("href"));
+  if (!target) return;
+  event.preventDefault();
+  const headerHeight = document.querySelector(".site-header")?.offsetHeight || 70;
+  const top = target.getBoundingClientRect().top + window.scrollY - headerHeight - 12;
+  history.replaceState(null, "", link.getAttribute("href"));
+  window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
 });
 
 document.querySelector("#year").textContent = new Date().getFullYear();

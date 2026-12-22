@@ -102,8 +102,21 @@ const domainTerms = [
   { pattern: "LLM", target: "glossary-llm" },
   { pattern: "LLMs", target: "glossary-llm" },
   { pattern: "MCP", target: "glossary-mcp" },
-  { pattern: "AI", target: "glossary-ai-ml" },
-  { pattern: "ML", target: "glossary-ai-ml" },
+  { pattern: "AI", target: "glossary-ai" },
+  { pattern: "ML", target: "glossary-ml" },
+  { pattern: "IP", target: "glossary-ip" },
+  { pattern: "ANSI", target: "glossary-ansi" },
+  { pattern: "Excel", target: "glossary-excel" },
+  { pattern: "C#", target: "glossary-csharp" },
+  { pattern: "VB.NET", target: "glossary-vbnet" },
+  { pattern: "Python", target: "glossary-python" },
+  { pattern: "C++", target: "glossary-cpp" },
+  { pattern: "SQL", target: "glossary-sql" },
+  { pattern: "VBA", target: "glossary-vba" },
+  { pattern: "JavaScript", target: "glossary-javascript" },
+  { pattern: "Computer vision", target: "glossary-computer-vision" },
+  { pattern: "Agentic solutions", target: "glossary-agentic-solutions" },
+  { pattern: "Data science", target: "glossary-data-science" },
   { pattern: "Jira", target: "glossary-jira" },
   { pattern: "Git", target: "glossary-git" },
   { pattern: "AutoCAD", target: "glossary-autocad" },
@@ -153,6 +166,8 @@ function linkDomainTerms(root) {
         const link = document.createElement("a");
         link.className = "domain-link";
         link.href = `#${term.target}`;
+        link.setAttribute("aria-label", `${termText}: jump to term in Domain Reference`);
+        link.title = "Jump to this term in 08 / DOMAIN REFERENCE";
         link.textContent = termText;
         fragment.append(link);
       } else {

@@ -78,11 +78,20 @@ const domainTerms = [
   { pattern: "BOM", target: "glossary-bom" },
   { pattern: "KBE", target: "glossary-kbe" },
   { pattern: "CAD", target: "glossary-cad-cam" },
-  { pattern: "CAM", target: "glossary-cad-cam" }
+  { pattern: "CAM", target: "glossary-cad-cam" },
+  { pattern: "Teamcenter", target: "glossary-teamcenter" },
+  { pattern: "CATIA", target: "glossary-catia" },
+  { pattern: "GA", target: "glossary-ga" },
+  { pattern: "ISO", target: "glossary-iso" },
+  { pattern: "ASTM", target: "glossary-astm-asme" },
+  { pattern: "ASME", target: "glossary-astm-asme" },
+  { pattern: "Agile", target: "glossary-agile-scrum" },
+  { pattern: "Scrum", target: "glossary-agile-scrum" },
+  { pattern: "SPM", target: "glossary-spm" }
 ];
 
 function linkDomainTerms(root) {
-  const skipSelector = "a, script, style, nav, .glossary";
+  const skipSelector = "a, script, style, nav, .glossary, .hero-visual";
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
     acceptNode(node) {
       if (!node.parentElement || node.parentElement.closest(skipSelector)) return NodeFilter.FILTER_REJECT;
@@ -95,11 +104,11 @@ function linkDomainTerms(root) {
 
   textNodes.forEach((textNode) => {
     const text = textNode.textData;
-    const alternatives = domainTerms
+    const terms = [...domainTerms].sort((a, b) => b.pattern.length - a.pattern.length);
+    const alternatives = terms
       .map(({ pattern }) => pattern.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
-      .sort((a, b) => b.length - a.length)
       .join("|");
-    const termLookup = new Map(domainTerms.map((term) => [term.pattern.toLowerCase(), term]));
+    const termLookup = new Map(terms.map((term) => [term.pattern.toLowerCase(), term]));
     const re = new RegExp(`(^|[^A-Za-z0-9])(${alternatives})(?=[^A-Za-z0-9]|$)`, "gi");
     const matches = [...text.matchAll(re)];
     if (!matches.length) return;
@@ -113,12 +122,15 @@ function linkDomainTerms(root) {
       if (termStart < cursor) return;
       if (termStart > cursor) fragment.append(document.createTextNode(text.slice(cursor, termStart)));
       const term = termLookup.get(termText.toLowerCase());
-      if (!term) return;
-      const link = document.createElement("a");
-      link.className = "domain-link";
-      link.href = `#${term.target}`;
-      link.textContent = termText;
-      fragment.append(link);
+      if (term) {
+        const link = document.createElement("a");
+        link.className = "domain-link";
+        link.href = `#${term.target}`;
+        link.textContent = termText;
+        fragment.append(link);
+      } else {
+        fragment.append(document.createTextNode(termText));
+      }
       cursor = termEnd;
     });
     if (cursor < text.length) fragment.append(document.createTextNode(text.slice(cursor)));

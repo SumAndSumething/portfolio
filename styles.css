@@ -173,6 +173,7 @@ h2 em { font-family: Georgia, serif; font-weight: 400; color: var(--orange); }
 .constraint-figure { width: min(300px, 35%); margin: 0; text-align: center; }
 .constraint-figure img { width: 100%; display: block; background: #fff; border: 1px solid var(--line); }
 .constraint-figure figcaption { margin-top: 8px; font: 700 9px "Space Mono", monospace; text-transform: uppercase; letter-spacing: .08em; }
+.kbe-figure img { object-fit: contain; }
 .approach-figures { display: flex; align-items: flex-start; justify-content: flex-end; gap: 16px; width: 52%; }
 .approach-figures .constraint-figure { width: 50%; }
 .approach-grid { display: grid; grid-template-columns: repeat(3,1fr); border-top: 1px solid var(--ink); }

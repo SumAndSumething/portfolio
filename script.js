@@ -27,7 +27,7 @@ function applyTheme(theme) {
     themeSwitch.setAttribute("aria-checked", String(themeSwitch.checked));
   }
   const themeColor = document.querySelector('meta[name="theme-color"]');
-  if (themeColor) themeColor.content = theme === "dark" ? "#111923" : "#101820";
+  if (themeColor) themeColor.content = theme === "dark" ? "#000000" : "#ffffff";
 }
 
 applyTheme(savedTheme === "dark" || savedTheme === "light" ? savedTheme : (systemTheme.matches ? "dark" : "light"));

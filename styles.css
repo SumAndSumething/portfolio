@@ -127,12 +127,14 @@ a { color: inherit; text-decoration: none; }
 .ring-middle { animation: cycle-spin-reverse 18s linear infinite; }
 .ring-inner { animation: cycle-spin 14s linear infinite; }
 .cycle-arrows path { stroke: var(--lime); stroke-width: 3; stroke-dasharray: 8 10; opacity: .68; }
-.cycle-node circle { fill: var(--hero-bg); stroke: currentColor; stroke-width: 2; filter: drop-shadow(0 0 16px rgba(200,219,90,.22)); }
+.cycle-node .node-core { fill: var(--hero-bg); stroke: currentColor; stroke-width: 2; filter: drop-shadow(0 0 16px rgba(200,219,90,.22)); }
+.cycle-node .echo-ring { fill: none; stroke: currentColor; stroke-width: 2; transform-box: fill-box; transform-origin: center; opacity: 0; animation: node-ripple 4.8s ease-out infinite; }
+.cycle-node .echo-two { animation-delay: 1.6s; }
+.cycle-node .echo-three { animation-delay: 3.2s; }
+.node-process .echo-ring { stroke: var(--lime); }
+.node-tools .echo-ring { stroke: #84949c; }
 .cycle-node text { fill: currentColor; font: 700 15px Calibri, Arial, sans-serif; letter-spacing: .08em; }
 .cycle-node text:last-child { font-size: 12px; font-weight: 400; letter-spacing: 0; opacity: .72; }
-.node-people { animation: cycle-focus 7s ease-in-out infinite; }
-.node-process { animation: cycle-focus 7s ease-in-out 2.3s infinite; }
-.node-tools { animation: cycle-focus 7s ease-in-out 4.6s infinite; }
 .cycle-center text { fill: currentColor; font: 700 24px Calibri, Arial, sans-serif; letter-spacing: .12em; }
 .cycle-center .cycle-center-sub { font-size: 11px; font-weight: 400; letter-spacing: .08em; opacity: .62; }
 .cycle-haze { animation: cycle-breathe 8s ease-in-out infinite; transform-origin: 310px 310px; }
@@ -140,7 +142,11 @@ a { color: inherit; text-decoration: none; }
 @keyframes cycle-spin { to { transform: rotate(360deg); } }
 @keyframes cycle-spin-reverse { to { transform: rotate(-360deg); } }
 @keyframes cycle-breathe { 0%,100% { transform: scale(.94); opacity: .55; } 50% { transform: scale(1.06); opacity: 1; } }
-@keyframes cycle-focus { 0%,100% { filter: blur(0); opacity: .68; } 38%,62% { filter: blur(5px); opacity: 1; } }
+@keyframes node-ripple {
+  0% { transform: scale(.82); opacity: .52; filter: blur(0); }
+  55% { opacity: .22; }
+  100% { transform: scale(2.15); opacity: 0; filter: blur(5px); }
+}
 .hero-stats { display: grid; grid-template-columns: repeat(3,1fr); border-top: 1px solid color-mix(in srgb, var(--hero-text) 18%, transparent); min-height: 116px; }
 .hero-stats div { display: flex; align-items: center; gap: 18px; border-right: 1px solid color-mix(in srgb, var(--hero-text) 18%, transparent); padding: 20px 28px 20px 0; }
 .hero-stats div:not(:first-child) { padding-left: 28px; }

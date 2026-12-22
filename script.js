@@ -58,9 +58,9 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
 const domainTerms = [
   { pattern: "NX Open", target: "glossary-nx-open-ufunc" },
   { pattern: "UFUNC", target: "glossary-nx-open-ufunc" },
-  { pattern: "GD&T", target: "glossary-alm-gdt" },
-  { pattern: "MBD", target: "glossary-mbd-pmi" },
-  { pattern: "PMI", target: "glossary-mbd-pmi" },
+  { pattern: "GD&T", target: "glossary-gdt" },
+  { pattern: "MBD", target: "glossary-mbd" },
+  { pattern: "PMI", target: "glossary-pmi" },
   { pattern: "ECTR", target: "glossary-ectr" },
   { pattern: "ECN", target: "glossary-ecn-ecr" },
   { pattern: "ECR", target: "glossary-ecn-ecr" },
@@ -68,12 +68,12 @@ const domainTerms = [
   { pattern: "NPD", target: "glossary-pdp-npd" },
   { pattern: "PLM", target: "glossary-plm-pdm" },
   { pattern: "PDM", target: "glossary-plm-pdm" },
-  { pattern: "ERP", target: "glossary-erp-sap" },
-  { pattern: "SAP", target: "glossary-erp-sap" },
-  { pattern: "PTS", target: "glossary-pts-poc-ga" },
-  { pattern: "POC", target: "glossary-pts-poc-ga" },
+  { pattern: "ERP", target: "glossary-erp" },
+  { pattern: "SAP", target: "glossary-sap" },
+  { pattern: "PTS", target: "glossary-pts" },
+  { pattern: "POC", target: "glossary-poc" },
   { pattern: "T4S", target: "glossary-t4s" },
-  { pattern: "ALM", target: "glossary-alm-gdt" },
+  { pattern: "ALM", target: "glossary-alm" },
   { pattern: "CRM", target: "glossary-crm" },
   { pattern: "BOM", target: "glossary-bom" },
   { pattern: "KBE", target: "glossary-kbe" },
@@ -87,7 +87,12 @@ const domainTerms = [
   { pattern: "ASME", target: "glossary-astm-asme" },
   { pattern: "Agile", target: "glossary-agile-scrum" },
   { pattern: "Scrum", target: "glossary-agile-scrum" },
-  { pattern: "SPM", target: "glossary-spm" }
+  { pattern: "SPM", target: "glossary-spm" },
+  { pattern: "BIW", target: "glossary-biw" },
+  { pattern: "DFMEA", target: "glossary-dfmea" },
+  { pattern: "DVP&R", target: "glossary-dvpr" },
+  { pattern: "RCA", target: "glossary-rca" },
+  { pattern: "Ufunc", target: "glossary-nx-open-ufunc" }
 ];
 
 function linkDomainTerms(root) {

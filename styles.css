@@ -120,7 +120,7 @@ a { color: inherit; text-decoration: none; }
 .graphic-orbit { color: #84949c; }
 .visual-label { position: absolute; font: 700 10px "Space Mono", monospace; border: 1px solid #84949c; background: var(--ink); padding: 6px 8px; }
 .label-one { right: 8%; top: 29%; }.label-two { left: 18%; bottom: 22%; }.label-three { right: 0; bottom: 38%; }
-.hero-stats { display: grid; grid-template-columns: repeat(3,1fr); border-top: 1px solid rgba(255,255,255,.18); min-height: 116px; }
+.hero-stats { display: grid; grid-template-columns: repeat(2,1fr); border-top: 1px solid rgba(255,255,255,.18); min-height: 116px; }
 .hero-stats div { display: flex; align-items: center; gap: 18px; border-right: 1px solid rgba(255,255,255,.18); padding: 20px 28px 20px 0; }
 .hero-stats div:not(:first-child) { padding-left: 28px; }
 .hero-stats div:last-child { border-right: 0; }

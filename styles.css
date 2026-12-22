@@ -3,6 +3,8 @@
   --paper: #ffffff;
   --hero-bg: #ffffff;
   --hero-text: #101820;
+  --diagram-bg: #ffffff;
+  --diagram-text: #101820;
   --white: #fff;
   --orange: #ff5a36;
   --lime: #c8db5a;
@@ -17,6 +19,8 @@
   --paper: #000000;
   --hero-bg: #000000;
   --hero-text: #ffffff;
+  --diagram-bg: #000000;
+  --diagram-text: #f7f8fa;
   --white: #f7fafc;
   --muted: #bdc7cc;
   --line: rgba(240,246,248,.16);
@@ -174,6 +178,19 @@ h2 em { font-family: Georgia, serif; font-weight: 400; color: var(--orange); }
 .constraint-figure img { width: 100%; display: block; background: #fff; border: 1px solid var(--line); }
 .constraint-figure figcaption { margin-top: 8px; font: 700 9px "Space Mono", monospace; text-transform: uppercase; letter-spacing: .08em; }
 .kbe-figure img { object-fit: contain; }
+.approach-diagram { display: block; width: 100%; aspect-ratio: 4 / 3; background: var(--diagram-bg); }
+.diagram-card { fill: var(--diagram-bg); stroke: color-mix(in srgb, var(--diagram-text) 22%, transparent); stroke-width: 1; }
+.approach-diagram text { font-family: Calibri, Arial, sans-serif; fill: var(--diagram-text); }
+.approach-diagram .diagram-title { font-size: 26px; font-weight: 400; }
+.approach-diagram .diagram-label { font-size: 20px; font-weight: 700; }
+.approach-diagram .knowledge-label { font-size: 28px; font-weight: 700; fill: #19a9dc; }
+.approach-diagram .cycle-title { fill: #c45cff; font-size: 24px; font-weight: 700; }
+.approach-diagram .diagram-caption { font-size: 9px; font-weight: 700; }
+.cycle-arrow { fill: none; stroke-width: 13; stroke-linecap: round; }
+.cycle-arrow-top { stroke: #62d000; }
+.cycle-arrow-right { stroke: #1558ff; }
+.cycle-arrow-left { stroke: #20bfa3; }
+.cycle-arrow-head { fill: #62d000; }
 .approach-figures { display: flex; align-items: flex-start; justify-content: flex-end; gap: 16px; width: 52%; }
 .approach-figures .constraint-figure { width: 50%; }
 .approach-grid { display: grid; grid-template-columns: repeat(3,1fr); border-top: 1px solid var(--ink); }

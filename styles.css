@@ -28,7 +28,7 @@
 
 * { box-sizing: border-box; font-family: Calibri, Arial, sans-serif !important; }
 em, i { font-style: normal !important; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
 body {
   margin: 0;
   color: var(--ink);
@@ -255,7 +255,7 @@ h2 em { font-family: Georgia, serif; font-weight: 400; color: var(--orange); }
 .glossary-heading > p { color: #666966; line-height: 1.6; }
 .glossary-grid { column-count: 3; column-gap: 28px; border-top: 2px solid var(--ink); padding-top: 8px; }
 .glossary-grid dl { display: contents; }
-.glossary-grid dl div { display: grid; grid-template-columns: 92px 1fr; gap: 8px; break-inside: avoid; border-bottom: 1px solid var(--line); padding: 7px 0; }
+.glossary-grid dl div { display: grid; grid-template-columns: 92px 1fr; gap: 8px; break-inside: avoid; border-bottom: 1px solid var(--line); padding: 7px 0; scroll-margin-top: 88px; }
 .glossary-grid dt { font: 700 11px Calibri, Arial, sans-serif; }
 .glossary-grid dd { margin: 0; color: #555956; font-size: 12px; line-height: 1.35; }
 .glossary-grid dt a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }

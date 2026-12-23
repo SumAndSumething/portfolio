@@ -34,6 +34,7 @@ body {
   color: var(--ink);
   background: var(--paper);
   -webkit-font-smoothing: antialiased;
+  padding-bottom: 68px;
 }
 a { color: inherit; text-decoration: none; }
 .shell { width: var(--shell); margin-inline: auto; }
@@ -43,7 +44,8 @@ a { color: inherit; text-decoration: none; }
 
 .site-header {
   position: fixed;
-  top: 0;
+  top: auto;
+  bottom: 0;
   left: 0;
   right: 0;
   transform: none;
@@ -110,7 +112,7 @@ a { color: inherit; text-decoration: none; }
 .theme-switch input:checked + .switch-track .icon-sun { color: #aab3c3; }
 .theme-switch input:checked + .switch-track .icon-moon { color: #fff; }
 
-.hero { min-height: 700px; background: var(--hero-bg); color: var(--hero-text); padding-top: 68px; overflow: hidden; scroll-margin-top: 68px; }
+.hero { min-height: 700px; background: var(--hero-bg); color: var(--hero-text); padding-top: 24px; overflow: hidden; scroll-margin-top: 68px; }
 .hero-grid { display: grid; grid-template-columns: 58% 42%; align-items: center; min-height: 500px; }
 .hero-copy { position: relative; z-index: 2; padding: 45px 0 35px; }
 .kicker { font: 700 15px "Calibri", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: color-mix(in srgb, var(--hero-text) 68%, transparent); }
@@ -314,7 +316,7 @@ h2 em { font-family: Calibri, Arial, sans-serif; font-weight: 700; color: var(--
   .nav-shell { width: 100%; gap: 14px; padding: 0 18px; }
   .menu-toggle { display: grid; gap: 5px; background: none; border: 0; padding: 10px; }
   .menu-toggle span:not(.sr-only) { display: block; width: 24px; height: 2px; background: #fff; }
-  .primary-nav { display: none; position: absolute; top: 70px; left: 0; right: 0; background: rgba(16,24,32,.98); padding: 24px 18px; flex-direction: column; align-items: stretch; gap: 0; border-radius: 0 0 18px 18px; }
+  .primary-nav { display: none; position: absolute; bottom: 68px; left: 0; right: 0; background: rgba(16,24,32,.98); padding: 24px 18px; flex-direction: column; align-items: stretch; gap: 0; border-radius: 18px 18px 0 0; }
   .primary-nav.open { display: flex; }
   .primary-nav a { padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.15); }
   .theme-switch { margin-left: auto; }
@@ -347,7 +349,7 @@ h2 em { font-family: Calibri, Arial, sans-serif; font-weight: 700; color: var(--
 @media (max-width: 600px) {
   :root { --shell: calc(100% - 28px); }
   .nav-shell { height: 68px; }
-  .primary-nav { top: 70px; }
+  .primary-nav { bottom: 68px; }
   .hero { padding-top: 70px; }
   .hero h1 { font-size: 46px; }
   .hero-intro { font-size: 16px; }

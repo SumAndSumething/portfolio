@@ -29,7 +29,7 @@ document.addEventListener("click", (event) => {
   if (!target) return;
   event.preventDefault();
   const headerHeight = document.querySelector(".site-header")?.offsetHeight || 70;
-  const top = target.getBoundingClientRect().top + window.scrollY - headerHeight - 12;
+  const top = target.getBoundingClientRect().top + window.scrollY - 24;
   history.replaceState(null, "", link.getAttribute("href"));
   window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
 });

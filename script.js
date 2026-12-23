@@ -14,6 +14,14 @@ primaryNav?.querySelectorAll("a").forEach((link) => {
   });
 });
 
+document.querySelectorAll('a[href="#top"]').forEach((link) => {
+  link.addEventListener("click", (event) => {
+    event.preventDefault();
+    history.replaceState(null, "", "#top");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+});
+
 document.addEventListener("click", (event) => {
   const link = event.target.closest('a[href^="#glossary-"]');
   if (!link) return;

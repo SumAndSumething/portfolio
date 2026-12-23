@@ -110,12 +110,12 @@ a { color: inherit; text-decoration: none; }
 .theme-switch input:checked + .switch-track .icon-sun { color: #aab3c3; }
 .theme-switch input:checked + .switch-track .icon-moon { color: #fff; }
 
-.hero { min-height: 780px; background: var(--hero-bg); color: var(--hero-text); padding-top: 82px; overflow: hidden; }
-.hero-grid { display: grid; grid-template-columns: 58% 42%; align-items: center; min-height: 580px; }
-.hero-copy { position: relative; z-index: 2; padding: 70px 0 50px; }
+.hero { min-height: 700px; background: var(--hero-bg); color: var(--hero-text); padding-top: 68px; overflow: hidden; scroll-margin-top: 68px; }
+.hero-grid { display: grid; grid-template-columns: 58% 42%; align-items: center; min-height: 500px; }
+.hero-copy { position: relative; z-index: 2; padding: 45px 0 35px; }
 .kicker { font: 700 15px "Calibri", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: color-mix(in srgb, var(--hero-text) 68%, transparent); }
 .kicker span { color: var(--lime); margin-right: 8px; }
-.hero h1 { margin: 32px 0 24px; font-size: clamp(58px, 7vw, 104px); line-height: .84; letter-spacing: -.065em; font-weight: 600; }
+.hero h1 { margin: 32px 0 24px; font-size: clamp(48px, 5.8vw, 82px); line-height: .88; letter-spacing: -.055em; font-weight: 600; }
 .hero h1 em { color: var(--orange); font-family: Calibri, Arial, sans-serif; font-weight: 700; }
 .hero-intro { max-width: 560px; color: color-mix(in srgb, var(--hero-text) 78%, transparent); font-size: 18px; line-height: 1.6; }
 .hero-actions { display: flex; align-items: center; gap: 30px; margin-top: 38px; }
@@ -158,14 +158,14 @@ a { color: inherit; text-decoration: none; }
 .hero-stats strong { color: var(--lime); font: 700 36px "Space Mono", monospace; white-space: nowrap; }
 .hero-stats span { color: color-mix(in srgb, var(--hero-text) 68%, transparent); font-size: 12px; line-height: 1.4; max-width: 150px; }
 
-.section { padding: 110px 0; }
+.section { padding: 84px 0; }
 .section-index { font: 700 10px "Space Mono", monospace; letter-spacing: .16em; text-transform: uppercase; margin: 0 0 54px; color: #777b78; }
 .section-index::after { content: ""; display: inline-block; width: 70px; height: 1px; background: currentColor; margin-left: 14px; vertical-align: middle; }
 .section-index.light { color: #99a1a5; }
 
 .manifesto { background: var(--paper); }
 .manifesto-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
-h2 { font-size: clamp(44px, 5.3vw, 76px); line-height: .95; letter-spacing: -.055em; margin: 0; font-weight: 600; }
+h2 { font-size: clamp(38px, 4.4vw, 62px); line-height: .97; letter-spacing: -.045em; margin: 0; font-weight: 600; }
 h2 em { font-family: Calibri, Arial, sans-serif; font-weight: 700; color: var(--orange); }
 .manifesto-copy { border-top: 2px solid var(--ink); padding-top: 24px; }
 .manifesto-copy p { color: #555956; line-height: 1.75; }
@@ -222,7 +222,7 @@ h2 em { font-family: Calibri, Arial, sans-serif; font-weight: 700; color: var(--
 .project-number { font: 700 20px "Space Mono", monospace; color: var(--orange); }
 .project-body { display: grid; grid-template-columns: 1fr 1.15fr; column-gap: 50px; }
 .project-type { grid-column: 1/-1; font: 700 10px "Space Mono", monospace; color: #777b78; letter-spacing: .12em; margin: 0 0 14px; }
-.project h3 { font-size: 35px; letter-spacing: -.045em; line-height: 1.05; margin: 0; }
+.project h3 { font-size: 30px; letter-spacing: -.035em; line-height: 1.08; margin: 0; }
 .project-body > p:not(.project-type) { color: #555956; line-height: 1.65; margin: 0; }
 .project ul { grid-column: 2; display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 18px 0 0; margin: 0; }
 .project li { font: 700 9px "Space Mono", monospace; text-transform: uppercase; border: 1px solid #bcbdb8; padding: 7px 9px; }
@@ -349,12 +349,12 @@ h2 em { font-family: Calibri, Arial, sans-serif; font-weight: 700; color: var(--
   .nav-shell { height: 68px; }
   .primary-nav { top: 70px; }
   .hero { padding-top: 70px; }
-  .hero h1 { font-size: 53px; }
+  .hero h1 { font-size: 46px; }
   .hero-intro { font-size: 16px; }
   .hero-actions { align-items: flex-start; flex-direction: column; gap: 16px; }
   .hero-visual { height: 330px; }
   .section { padding: 78px 0; }
-  h2 { font-size: 45px; }
+  h2 { font-size: 39px; }
   .manifesto-copy .lead { font-size: 21px; }
   .timeline-item.featured { margin-inline: -14px; padding-inline: 14px; }
   .project { grid-template-columns: 38px 1fr; }

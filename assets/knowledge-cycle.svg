@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" width="600" height="440">
+  <defs>
+    <filter id="dropShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="1.5" dy="2.5" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <!-- Transparent background -->
+
+  <!-- Curved Cycle Arrows -->
+  <g filter="url(#dropShadow)">
+    <!-- Top Green Arrow -->
+    <path d="M 216.07 54.40 A 184.00 184.00 0 0 1 316.95 43.80 L 319.73 28.04 L 347.93 69.23 L 308.62 91.07 L 311.39 75.31 A 152.00 152.00 0 0 0 228.06 84.07 Z" fill="#70ad47"/>
+    <!-- Bottom-Right Blue Arrow -->
+    <path d="M 469.00 225.00 A 184.00 184.00 0 0 1 421.74 348.12 L 433.63 358.83 L 378.94 364.28 L 386.07 316.00 L 397.96 326.71 A 152.00 152.00 0 0 0 437.00 225.00 Z" fill="#4472c4"/>
+    <!-- Bottom-Left Teal-Green Arrow -->
+    <path d="M 182.11 377.54 A 184.00 184.00 0 0 1 106.47 269.51 L 90.94 273.38 L 117.00 225.00 L 153.04 257.90 L 137.52 261.77 A 152.00 152.00 0 0 0 200.00 351.01 Z" fill="#3eb47b"/>
+  </g>
+
+  <!-- Central Title -->
+  <text x="285" y="218" text-anchor="middle" font-family="Calibri, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="48" font-weight="bold" fill="transparent">Knowledge</text>
+
+  <!-- Cycle Labels -->
+  <text x="115" y="138" text-anchor="middle" font-family="Calibri, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="transparent">Consolidate</text>
+  <text x="455" y="138" text-anchor="middle" font-family="Calibri, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="transparent">Collaborate</text>
+  <text x="285" y="422" text-anchor="middle" font-family="Calibri, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="transparent">Protect</text>
+</svg>

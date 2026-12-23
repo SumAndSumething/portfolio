@@ -376,6 +376,7 @@ h2 em { font-family: Calibri, Arial, sans-serif; font-weight: 700; color: var(--
   .education-detail { grid-template-columns: 1fr; gap: 10px; }
   .glossary-grid dl div { grid-template-columns: 1fr; gap: 4px; padding: 8px 0; }
   .contact-meta { flex-direction: column; gap: 12px; }
+  .contact-meta a { font-size: 27px; }
   .contact-email { font-size: 24px; overflow-wrap: anywhere; }
   .footer-inner { height: auto; padding: 28px 0; gap: 16px; flex-wrap: wrap; }
 }

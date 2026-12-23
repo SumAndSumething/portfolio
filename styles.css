@@ -112,19 +112,19 @@ a { color: inherit; text-decoration: none; }
 .theme-switch input:checked + .switch-track .icon-sun { color: #aab3c3; }
 .theme-switch input:checked + .switch-track .icon-moon { color: #fff; }
 
-.hero { min-height: 700px; background: var(--hero-bg); color: var(--hero-text); padding-top: 0; overflow: hidden; scroll-margin-top: 68px; }
-.hero-grid { display: grid; grid-template-columns: 58% 42%; align-items: center; min-height: 500px; }
-.hero-copy { position: relative; z-index: 2; padding: 24px 0 35px; }
+.hero { min-height: 620px; background: var(--hero-bg); color: var(--hero-text); padding-top: 0; overflow: hidden; scroll-margin-top: 68px; }
+.hero-grid { display: grid; grid-template-columns: 58% 42%; align-items: center; min-height: 430px; }
+.hero-copy { position: relative; z-index: 2; padding: 12px 0 18px; }
 .kicker { font: 700 15px "Calibri", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: color-mix(in srgb, var(--hero-text) 68%, transparent); }
 .kicker span { color: var(--lime); margin-right: 8px; }
-.hero h1 { margin: 32px 0 24px; font-size: clamp(48px, 5.8vw, 82px); line-height: .88; letter-spacing: -.055em; font-weight: 600; }
+.hero h1 { margin: 18px 0 14px; font-size: clamp(48px, 5.8vw, 82px); line-height: .88; letter-spacing: -.055em; font-weight: 600; }
 .hero h1 em { color: var(--orange); font-family: Calibri, Arial, sans-serif; font-weight: 700; }
 .hero-intro { max-width: 560px; color: color-mix(in srgb, var(--hero-text) 78%, transparent); font-size: 18px; line-height: 1.6; }
-.hero-actions { display: flex; align-items: center; gap: 30px; margin-top: 38px; }
+.hero-actions { display: flex; align-items: center; gap: 30px; margin-top: 24px; }
 .button { display: inline-flex; align-items: center; justify-content: space-between; gap: 30px; min-height: 50px; padding: 0 18px; margin: 0 10px; font: 700 12px Calibri, Arial, sans-serif; text-transform: uppercase; letter-spacing: .06em; }
 .button-primary { background: var(--lime); color: var(--ink); }
 .text-link { font: 700 12px "Space Mono", monospace; text-transform: uppercase; border-bottom: 1px solid var(--hero-text); padding: 8px 0; }
-.hero-visual { height: 590px; color: #84949c; position: relative; }
+.hero-visual { height: 500px; color: #84949c; position: relative; }
 .hero-visual svg { width: 100%; height: 100%; transform: none; }
 .information-cycle-image { width: 100%; height: 100%; object-fit: contain; filter: saturate(1.08) contrast(1.04); }
 .cycle-visual { width: 100%; height: 100%; overflow: visible; color: var(--hero-text); }
@@ -153,14 +153,14 @@ a { color: inherit; text-decoration: none; }
   55% { opacity: .22; }
   100% { transform: scale(2.15); opacity: 0; filter: blur(5px); }
 }
-.hero-stats { display: grid; grid-template-columns: repeat(3,1fr); border-top: 1px solid color-mix(in srgb, var(--hero-text) 18%, transparent); min-height: 116px; }
-.hero-stats div { display: flex; align-items: center; gap: 18px; border-right: 1px solid color-mix(in srgb, var(--hero-text) 18%, transparent); padding: 20px 28px 20px 0; }
+.hero-stats { display: grid; grid-template-columns: repeat(3,1fr); border-top: 1px solid color-mix(in srgb, var(--hero-text) 18%, transparent); min-height: 96px; }
+.hero-stats div { display: flex; align-items: center; gap: 18px; border-right: 1px solid color-mix(in srgb, var(--hero-text) 18%, transparent); padding: 14px 28px 14px 0; }
 .hero-stats div:not(:first-child) { padding-left: 28px; }
 .hero-stats div:last-child { border-right: 0; }
 .hero-stats strong { color: var(--lime); font: 700 36px "Space Mono", monospace; white-space: nowrap; }
 .hero-stats span { color: color-mix(in srgb, var(--hero-text) 68%, transparent); font-size: 12px; line-height: 1.4; max-width: 150px; }
 
-.section { padding: 84px 0; }
+.section { padding: 70px 0; }
 .section-index { font: 700 10px "Space Mono", monospace; letter-spacing: .16em; text-transform: uppercase; margin: 0 0 54px; color: #777b78; }
 .section-index::after { content: ""; display: inline-block; width: 70px; height: 1px; background: currentColor; margin-left: 14px; vertical-align: middle; }
 .section-index.light { color: #99a1a5; }
